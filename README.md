@@ -10,7 +10,7 @@
   <a href="mailto:krankit2007@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://ankitraj2707.vercel.app/">
+  <a href="https://ankitrajportfolio27.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
   </a>
 </p>
