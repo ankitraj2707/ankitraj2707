@@ -126,6 +126,8 @@ A public welfare platform designed to simplify government scheme discovery and m
 
 ### ✈️ 3. TourEase
 
+🔗 [Live Demo](https://tourease-india.vercel.app/)
+
 A tourism and travel itinerary platform focused on simplifying trip planning with scalable backend architecture.
 
 **Tech Stack:** PostgreSQL • Prisma • Backend Development
